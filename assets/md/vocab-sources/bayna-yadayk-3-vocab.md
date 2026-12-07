@@ -155,4 +155,21 @@ Source: Bayna Yadayk 3, scan pp.132–138 (title p132; reading هجرة العق
 
 **أضداد (من تدريب 6):** الاستقرار↔الرحيل · داخل↔خارج · أول↔آخر · الذهاب↔العودة · الشرق↔الغرب · الغنية↔الفقيرة · السعادة↔الشقاء · اليوم↔غداً
 
-## Units 7–16 — TODO (render + read each unit's النص القرائي + مفردات/أفعال/تعبيرات, same method)
+## Unit 7 — طَابَ نَوْمُكُم... طَابَ يَوْمُكُم (الوحدة ٧، الدروس ٤٣–٤٥، scan pp.128–134 / printed ١٢٨–١٣٤)
+
+**Reading (مجلة الفيصل, بتصرّف):** Sleep is a necessity for all living creatures (the cat curls like a ball, birds sleep when night falls). Sleep is negated from Allah alone (Āyat al-Kursī). Deprivation of sleep causes many dangers; those under stress of modern life wish for restful sleep at any price. In sleep the heart-rate and breathing slow, the muscles go slack (تسترخي العضلات), and the nervous system recovers its vigour. The sleeper loses control of his will — cannot choose what he touches or dreams — hence washing the hand 3× on waking, and hence sleep is نوع من الوفاة (al-Anʿām 6:60). Night sleep is more beneficial than day sleep; its first part is better than its last (the Prophet ﷺ slept early, rose to pray). The righteous rose in the last third. Some youths reversed the fiṭrah — slept by day, stayed up by night — so the barakah of their work departed («بُورِك لأمتي في بُكورها»). Fathers complain of lazy adolescent sons who sleep till noon, especially on the weekend. People need 7–8 hrs/night (ages 17–25), varying by body and age; children need more, in longer stretches. Continuous lack of sleep makes a person quicker to anger (أسرع انفعالًا) and weaker at bonding (أضعف تآلفًا) → family & marital problems. Doctors' advice: quiet dark place, comfortable bed, fixed sleep/wake times even on weekends, no late-day قيلولة, don't go to bed until drowsy, lukewarm milk helps. «طاب نومكم... طاب يومكم».
+
+**Āyāt:** al-Baqarah 2:255 (Āyat al-Kursī — لا تأخذه سنة ولا نوم); al-Anʿām 6:60 (يتوفاكم بالليل); al-Dhāriyāt 51:17 (كانوا قليلًا من الليل ما يهجعون); al-Nabaʾ 78:9–11 (نومكم سباتًا / الليل لباسًا / النهار معاشًا).
+**Aḥādīth:** wash hand 3× on waking (muttafaq ʿalayh, Abū Hurayrah); waking duʿāʼ الحمد لله الذي أحيانا...; «بُورِك لأمتي في بُكورها» (Abū Dāwūd/Tirmidhī/Ibn Mājah, Ṣakhr al-Ghāmidī, ḥasan).
+
+**المفردات (by theme):** السَّهَر، القَيْلُولَة، البُكُور، التَّبْكِير، الفِطْرَة، وتيرة الحياة العصرية، سُبات، سِنَة، وفاة، النُّشُور، بركة، الصالحون، الأرق، التوتر، الانفعال، التآلف، الإنتاج، نصيحة ج نصائح، نظام ثابت، حليب فاتر، مشكلات عائلية، مراهق ج مراهقون، كسل، ضرورة حياتية، حرمان، كائن حي، دقّات القلب، التنفّس، عضلة، الجهاز العصبي، نشاط، اليقظة.
+
+**الأفعال (22):** نام/ينام، استيقظ/يستيقظ (من)، سهر/يسهر، حرم/يحرم (من)، ارتاح/يرتاح، احتاج/يحتاج (إلى)، تمنّى/يتمنّى، انخفض/ينخفض، استرخى/يسترخي، توفّى/يتوفّى، حمد/يحمد، أحيا/يحيي، نصح/ينصح (بـ)، حافظ/يحافظ (على)، تناول/يتناول، تراوح/يتراوح (بين)، أدّى/يؤدّي (إلى)، سبّب/يسبّب، شكا/يشكو (من)، ساعد/يساعد (على)، بعُد/يبعُد (عن). [تدريب ١ حروف الجر: من، عن، بين، في، على، بـ، إلى، لـ with يؤدّي/يسبّب/يرغب/يتكلم/يشكو/يتراوح/يساعد/يبعد/حدث/يحرم.]
+
+**التعبيرات:** طاب نومكم طاب يومكم؛ النوم ضرورة حياتية؛ يتمنون النوم المريح مقابل أي شيء؛ تزداد سرعة دقات القلب؛ يعود له نشاطه بعد التعب؛ النائم يفقد التحكم في إرادته؛ حقًّا إن النوم نوع من الوفاة؛ غيّر بعض الشباب هذا العنصر الفطري؛ ذهبت بركة العمل منهم؛ يشكو بعض الآباء من كسل أبنائهم المراهقين؛ النقص المستمر في النوم يجعل الإنسان أسرع انفعالًا؛ البُعد عن القيلولة في وقت متأخر من النهار.
+
+**الجموع (تدريب ٣):** كائن→كائنات، ساعة→ساعات، دقّة→دقّات، عضلة→عضلات، مراهق→مراهقون، نصيحة→نصائح، فترة→فترات، طفل→أطفال، وقت→أوقات، أمّ→أمهات، أب→آباء، حلم→أحلام، خطر→أخطار، عمر→أعمار.
+**الأضداد (تدريب ٤):** بالليل↔بالنهار، تزيد↔تنقص، الراحة↔التعب، بطيئة↔سريعة، أقلّ↔أكثر، يكره↔يحبّ، مبكّر↔متأخّر، الأول↔الآخر، يأخذ↔يعطي، تخرج↔تدخل.
+**Grammar of the unit (lesson 42/45):** تعدية الأفعال (lāzim/mutaʿaddin) & الممنوع من الصرف (diptotes) — taught in Naḥw/Ṣarf, not duplicated in vocab page.
+
+## Units 8–16 — TODO (render + read each unit's النص القرائي + مفردات/أفعال/تعبيرات, same method)
