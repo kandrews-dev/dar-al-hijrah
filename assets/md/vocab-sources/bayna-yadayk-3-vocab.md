@@ -172,4 +172,22 @@ Source: Bayna Yadayk 3, scan pp.132–138 (title p132; reading هجرة العق
 **الأضداد (تدريب ٤):** بالليل↔بالنهار، تزيد↔تنقص، الراحة↔التعب، بطيئة↔سريعة، أقلّ↔أكثر، يكره↔يحبّ، مبكّر↔متأخّر، الأول↔الآخر، يأخذ↔يعطي، تخرج↔تدخل.
 **Grammar of the unit (lesson 42/45):** تعدية الأفعال (lāzim/mutaʿaddin) & الممنوع من الصرف (diptotes) — taught in Naḥw/Ṣarf, not duplicated in vocab page.
 
-## Units 8–16 — TODO (render + read each unit's النص القرائي + مفردات/أفعال/تعبيرات, same method)
+## Unit 8 — نَوَادِرُ وَطُرَف (الوحدة ٨، الدروس ٥٠–٥١، scan pp.173–177 / printed ١٤٨–١٥٢)
+
+**NB spelling:** source glossary gives طُرْفَة→طُرَف (ط), so the title is **نَوَادِرُ وَطُرَف** not ...وَظُرَف. Corrected site-wide (486 nav dropdowns). Filename stays vocab-32-nawadir-tturaf.html.
+
+**Reading (نوادر = classical Arabic anecdotes, 8 short tales):** ما قبل القراءة box names 3 proverbial characters — **أَشْعَب** (lived in Madīna, byword for greed «أَطْمَعُ مِنْ أَشْعَب»), **عُثْمَانُ بْنُ رَوَاح** (byword for laziness/الكسل), **جُحَا** (folk trickster — نوادر تدل على ذكاء يخفيه بالبلاهة). Tales: (1) ugly ʿImrān & his beautiful wife — "I became beautiful / then we're both in Paradise: I was given beauty and شكرت, you were given me and صبرت, والصابر والشاكر في الجنة." (2) a طُفَيْلِي follows a crowd expecting a وليمة; they're poets reciting مدائح to the amīr for jawāʾiz; each أنشد قصيدته, only the ṭufaylī left silent — asked to recite, says "لست شاعرًا، أنا من الغاوين الذين قال الله فيهم ﴿وَالشُّعَرَاءُ يَتَّبِعُهُمُ الْغَاوُونَ﴾" — amīr laughs, gives him a prize. (3) lazy ʿUthmān ibn Rawāḥ travelling: friend says buy meat/cook it; each time "والله لا أستطيع"; friend does it all, sets food down — "won't you eat?" "استحييت من كثرة اعتذاري" & ate drowning in laughter. (4) Ashʿab crashes a meal, greets «السلام عليكم يا أيها اللِّئام», they protest "بل كرام"; sits, prays «اللهم اجعلهم من الصادقين واجعلني من الكاذبين», plunges hand into the قصعة — "what are you eating?" "سمًّا!" "الحياة من بعدكم حرام". (5) أبو دُلامة & caliph al-Mahdī — recites an ode that pleases him; asks in turn for a صيد dog, a jawād, a khādima, then money — makes al-Mahdī laugh who أمر له بمال يكفي لنفقة بيته. (6) Ibn al-Jawzī (كتاب الأذكياء): a clever child cries, "الطعام حارّ" — "leave it to cool" — "أنتم لا تتركونه [لي]". (7) جحا digs a حفرة in the صحراء — buried dirhams; "what's your علامة?" "a سحابة in the sky that was shading it." (8) جحا buys 10 حمير, rides one, counts 9 (forgets his own), dismounts counts 10 — "المشي خير من أن أركب وأخسر حمارًا."
+
+**Āyah:** al-Shuʿarāʾ 26:224 ﴿وَالشُّعَرَاءُ يَتَّبِعُهُمُ الْغَاوُونَ﴾ (inline in tale 2).
+**Ḥadīth anchor (for tale 1):** Muslim, from Ṣuhayb: «عَجَبًا لِأَمْرِ المُؤْمِنِ... إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ... وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ».
+
+**المفردات (by theme):** نادرة ج نوادر، طُرفة ج طُرَف، طُفَيْلِي، بلاهة، ذكاء، الطمع، الكسل، مُضحِك؛ وليمة ج ولائم، دعوة، قَصعة ج قِصَع، سُمّ، جائزة ج جوائز، نفقة؛ مديح ج مدائح، قصيدة ج قصائد، شاعر ج شعراء، لئيم ج لئام، كريم ج كرام، الصابر، الشاكر، الغاوون (مف غاوٍ منقوص)؛ الخليفة ج خلفاء، جواد ج جياد، حمار ج حمير، الصحراء، حفرة ج حفر، علامة، سحابة ج سحاب، دراهم مف درهم. [تدريب 1 تعريفات→كلمات معروفة: العين، الوليمة، السوق، الخادم، الصحراء، الطفيلي، الصادق، الجواد، الأسرة.]
+
+**الأفعال (22):** دخل على، ازداد، تمالك، أدام، شكر، صبر على، اعتقد، قصد، أنشد، أمر لـ...بـ، استحيا من، طبخ، أشار إلى، مدّ، حفر، دفن، حسب، ركب، خسر، سأل عن، نظر إلى، عدا على. [تدريب 2 حروف: بـ، إلى، من، على، له، في، عن، مع with سافر/أمر/تكلم/استحيا/دخل/أشار/ذكر/سأل/نظر/يعدو.]
+
+**التعبيرات:** أطمع من أشعب؛ يُضرب به المثل في الكسل؛ ذكاء يخفيه بالبلاهة؛ الصابر والشاكر كلاهما في الجنة؛ لم يتمالك أن يديم النظر إليها؛ أنشد قصيدة فأعجبته؛ فضحك الأمير من إجابته؛ أمر له بمال يكفي لنفقة بيته؛ استحييت من كثرة اعتذاري؛ الحياة من بعدكم حرام؛ اتركه حتى يبرد... أنتم لا تتركونه؛ المشي خير من أن أركب وأخسر حمارًا.
+
+**الجموع (جمع تكسير):** نادرة→نوادر، طرفة→طرف، مديح→مدائح، قصيدة→قصائد، شاعر→شعراء، لئيم→لئام، كريم→كرام، جواد→جياد، حمار→حمير، خليفة→خلفاء، قصعة→قصع، درهم→دراهم.
+**Grammar of the unit (lessons 48–49):** الإملاء همزة القطع/الوصل + الممنوع من الصرف (diptotes) — taught in Ṣarf/Naḥw, not duplicated. (Note: Unit 7 ran long, lessons 42–49; Unit 8 reading = lessons 50–51.)
+
+## Units 9–16 — TODO (render + read each unit's النص القرائي + مفردات/أفعال/تعبيرات, same method)
