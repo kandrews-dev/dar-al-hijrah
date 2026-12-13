@@ -1,2 +1,4 @@
 .quran-uthmani.json
 assets/pdfs/sharh-thalathat-al-usul-uthaymin.pdf
+__pycache__/
+.claude/settings.local.json
