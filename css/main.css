@@ -413,6 +413,7 @@ body {
 /* Year selector in header */
 .year-selector {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
   flex-shrink: 0;
 }
@@ -1647,7 +1648,10 @@ body {
   display: flex;
   align-items: center;
 }
-#theme-dock.collapsed .theme-panel { transform: translateX(112%); }
+/* Collapsed = the panel leaves the layout. Translating it off-screen instead
+   (the old rule) kept its width in the flex row, so the THEME handle floated
+   ~125px in from the edge, over the lesson text. */
+#theme-dock.collapsed .theme-panel { display: none; }
 .theme-handle {
   background: var(--brand);
   color: var(--on-brand);
@@ -1853,6 +1857,15 @@ body {
   color: var(--brand-deep);
   padding-top: 12px;
 }
+.print-sheet-sub-row td {
+  background: transparent !important;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-mid);
+  padding-top: 12px;
+  border-bottom: 1px solid var(--line-strong);
+}
+.print-sheet-sub-row td span { font-size: 0.95rem; }
 @media print {
   .print-sheet-table th { background: #444 !important; color: white !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .print-sheet-unit-row td { background: #eee !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -1975,3 +1988,43 @@ body {
   font-size:.74rem; font-weight:600; letter-spacing:.04em; display:flex; align-items:center;
   justify-content:center; gap:6px; transition:background var(--duration) var(--ease); }
 #mode-toggle:hover { background:var(--surface-2); }
+
+/* ── Header: responsive layout ───────────────────────────────────
+   Two defects, both measured in headless Chrome before this fix:
+   1. The flex item inside .header-inner is the <nav>, not .main-nav, and a
+      flex item will not shrink below its content (min-width:auto). The full
+      header is ~1220px wide, so every screen narrower than that grew a
+      sideways scroll — a 390px phone rendered a 1012px-wide page.
+   2. .main-nav's overflow-x:auto silently forces overflow-y:auto as well,
+      which clipped the Arabic dropdown inside the 70px nav strip at every
+      width: on desktop the menu opened, invisibly.
+   Wide: one row, nothing clipped. ≤1240px: the nav takes its own row.
+   ≤900px: that row scrolls sideways, and the dropdown is positioned against
+   the sticky header instead of the tab, so the scrolling strip cannot clip it
+   (an overflow box does not clip descendants whose containing block is one of
+   its ancestors). */
+.header-inner > nav { flex: 1 1 auto; min-width: 0; }
+.main-nav { overflow: visible; }
+
+@media (max-width: 1240px) {
+  .header-inner { flex-wrap: wrap; height: auto; padding-top: 8px; column-gap: var(--space-md); row-gap: 2px; }
+  .site-logo { margin-right: auto; }
+  .header-inner > nav { order: 3; flex-basis: 100%; }
+  .main-nav { justify-content: center; padding-bottom: 6px; }
+}
+@media (max-width: 900px) {
+  .site-header { padding: 0 var(--space-md); }
+  .main-nav { overflow-x: auto; overflow-y: hidden; justify-content: safe center; }
+  .nav-item.has-dropdown { position: static; }
+  .nav-dropdown { left: 8px; right: 8px; transform: none; max-height: calc(100vh - 150px); overflow-y: auto; }
+}
+@media (max-width: 600px) {
+  .site-logo { flex-shrink: 1; min-width: 0; }
+  #search-fab span { display: none; }
+  #search-fab { padding: 9px; }
+  .nav-item a { padding: 6px 10px; }
+  /* lesson title card: eyebrow + year badge on one line, the title below at
+     full width — as a single no-wrap row the eyebrow became a one-word column */
+  .lesson-card-header { flex-wrap: wrap; gap: 6px 10px; padding: var(--space-md) var(--space-lg); }
+  .lesson-title-wrap { flex-basis: 100%; margin: 4px 0 0; }
+}

@@ -216,10 +216,12 @@ def memorize(ar, en):
 
 
 def aiquiz(topic):
-    return (u'\n        <div style="text-align:center;margin-top:var(--space-lg)">\n'
-            u'          <button class="btn-gold" onclick="generateAIQuiz(\'%s\')">'
-            u'✨ Generate an extra quiz on this lesson</button>\n'
-            u'        </div>\n') % topic
+    """Retired 2026-12-13: emits nothing. The "Generate an extra quiz" button
+    never worked on a static site (it called generateAIQuiz with one argument,
+    so it returned at once; the function itself needed an API key in the
+    browser) and was removed from all 97 pages by _rm_aiquiz.py. Kept as a
+    no-op so the 43 builders that call it can still be re-run unchanged."""
+    return u''
 
 
 def further(items=None):

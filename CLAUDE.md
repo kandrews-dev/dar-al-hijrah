@@ -30,6 +30,17 @@ python _searchindex.py        # run from the repo root; --check proves a rebuild
 
 This re-scans all HTML files and injects the `MDRS_SEARCH` array into `js/main.js` at the `// %%INDEX%%` marker. Skipping this step leaves the search stale.
 
+## Checking the site before publishing
+
+Each tool self-tests on seeded defects before it reports, so a failed self-test means the tool is wrong, not the site.
+
+```powershell
+python _siteaudit.py          # every page: links (against git ls-files), structure, handlers, head tags, quiz ids, titles, orphans, and the dictionary's chain + counts + build-log wording
+node _browsercheck.js         # every page in headless Chrome: JS exceptions, console errors, 404s, horizontal overflow at phone width, then clicks every control; pass page paths to check only those
+python _printsheets.py        # regenerate the printable vocab lists after any vocab lesson changes (dry run; --write to save, --selftest)
+python _verifyayat.py         # every quoted āyah against the Uthmani text
+```
+
 ## Architecture
 
 ```
@@ -64,10 +75,9 @@ Key globals and functions:
 - `STATE` — `{ year, progress, scores }`, persisted to `localStorage` under keys `mdrs_year`, `mdrs_progress`, `mdrs_scores`
 - `markLessonComplete(id)` — saves a lesson's completion flag
 - `initQuiz(id)` / `initTrueFalse()` / `initMCQ()` — auto-initialize from `data-quiz` / `data-quiz-id` attributes
-- `initFlashcards()` — targets `[data-ar]` / `[data-en]` vocab cards
+- `initFlashcards()` — targets `[data-ar]` / `[data-en]` vocab cards. The card front shows `data-ar`, not the visible `.vocab-ar` span, so `data-ar` must carry the full ḥarakāt.
 - `initThemeSwitcher()` — injects the pop-out `#theme-dock`
 - `initSearch()` — Ctrl/⌘-K or `/` to open the command-palette overlay
-- `generateAIQuiz(id)` — wired in HTML but requires a backend API key; currently non-functional as a static file
 
 Exams are **self-contained** per-file (inline `<style>` + `<script>`): 35 marks, 35-min timer, 5 sections, auto-marked, score saved to `STATE.scores`.
 
@@ -83,10 +93,9 @@ Every lesson file must follow this structure in order:
 3. `<div class="objectives-box">` — 3–5 bullet learning objectives
 4. Bilingual sections: Arabic proof/text stacked above English explanation
 5. Vocab flashcards (`data-ar` / `data-translit` / `data-en` / `data-root` / `data-definition` / `data-example`)
-6. Exercises: T/F (`data-quiz="tf"`) and MCQ (`data-quiz="mcq"`) blocks, each with `data-quiz-id="<id>"`
+6. Exercises: T/F (`data-quiz="tf"`) and MCQ (`data-quiz="mcq"`) blocks. Scores are saved by `data-quiz-id`, so the two blocks need different ids: `<id>` for T/F, `<id>-mcq` for MCQ.
 7. Memorize block
-8. AI quiz button: `<button onclick="generateAIQuiz('<id>')">`
-9. Prev / continue nav with `markLessonComplete('<id>')`
+8. Prev / continue nav with `markLessonComplete('<id>')`
 
 **Lesson ID format:** `<subject-prefix><unit>-l<lesson>` e.g. `aq4-l2`, `fq2-l1`, `nh-l5`, `is1-l3`, `sr-l1`, `hd-h01`, `qr-fatihah`.
 
@@ -113,7 +122,7 @@ When adding a new tab or changing the nav, update all ~80 pages in one scripted 
 
 ## Progress tracking
 
-`_PROGRESS.md` at the site root is the single source of truth. Update the tab completion percentage and the home page `.completion` bars whenever a tab's lesson count changes.
+`_PROGRESS.md` at the site root is the single source of truth. When a tab's lesson count changes, update the matching card count on the home page (`index.html` — it states counts, e.g. "7 units · al-Wāsiṭiyyah (54 lessons)", and has no progress bars). Pages carry no build-status wording ("coming soon", "now complete", "being built") — the site reads as finished at every stage.
 
 ## PDF text extraction
 

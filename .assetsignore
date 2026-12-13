@@ -5,3 +5,5 @@ CLAUDE.md
 _PROGRESS.md
 assets/md
 wrangler.jsonc
+__pycache__
+_browsercheck.js
