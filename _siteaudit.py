@@ -40,8 +40,12 @@ What it checks, per page, and why each one is here:
                 "N words", a teaser's "N more words", a letter's "N words in K
                 parts", the index tiles and grand total -- equals the entries
                 actually on the pages; and no build-log narration ("skipped",
-                "verified", "batch", "Coming next" ...) is left in its prose.
-                All three have been wrong here at once (2026-12-13).
+                "verified", "batch", "Coming next" ...) is left in its prose
+                or its meta descriptions. All three have been wrong here at
+                once (2026-12-13). It also refuses any credit of the glossary
+                to the University of Madinah: the book is Imam Muhammad ibn
+                Saud Islamic University's (title page, 1421/2000), and 137
+                pages said otherwise until 2026-12-14.
 
 Site-wide: duplicate lesson ids (markLessonComplete) and quiz ids across pages
 (progress and scores are stored by id, so a collision merges two records),
@@ -469,11 +473,30 @@ DICT_BUILDLOG = re.compile(
     r'skipped|duplicate|de-dup|verified|genuine|\bbatch|now built|now complete|This completes|'
     r'built so far|letter-divider|-word close|Coming next|مكتمل|Next batch|in progress|'
     r'Not yet built|never reconstructed|working as intended')
+# The glossary is Imam Muhammad ibn Saud Islamic University's (its title and
+# cataloguing pages, 1421/2000). The site credited Madinah from August to
+# December 2026; any page that names Madinah as the source is wrong.
+DICT_SOURCE_MSG = ('names the University of Madinah: the glossary is Imam Muhammad ibn Saud '
+                   'Islamic University\'s (Riyadh, 1421/2000), per its title page')
+
+
+def meta_desc(s):
+    """Text of every description meta tag (name= or property=, either order)."""
+    head = s[:s.find('</head>')] if '</head>' in s else ''
+    out = []
+    for tag in re.findall(r'<meta\b[^>]*>', head):
+        if re.search(r'(?:name|property)="(?:og:|twitter:)?description"', tag):
+            m = re.search(r'content="([^"]*)"', tag)
+            if m:
+                out.append(m.group(1))
+    return ' '.join(out)
 
 
 def dictionary_checks(pages):
     """(page, detail) for every break in the dictionary's chain, every stated
-    count that disagrees with the entries on the pages, and any build-log prose."""
+    count that disagrees with the entries on the pages, any build-log prose
+    (in the page or its meta description), and any credit of the glossary to
+    the University of Madinah."""
     index = pages.get(DICT_DIR + 'dictionary-index.html')
     if index is None:
         return []
@@ -534,6 +557,10 @@ def dictionary_checks(pages):
                 out.append((r, 'says the letter runs to %s words; it has %d' % (n, total[L])))
         for w in sorted(set(DICT_BUILDLOG.findall(prose))):
             out.append((r, 'build-log wording: "%s"' % w))
+        for w in sorted(set(DICT_BUILDLOG.findall(meta_desc(s)))):
+            out.append((r, 'build-log wording in the meta description: "%s"' % w))
+        if 'University of Madinah' in s:
+            out.append((r, DICT_SOURCE_MSG))
 
     idx = DICT_DIR + 'dictionary-index.html'
     for L, n in re.findall(r'href="dictionary-([a-z]+)\.html".*?(\d[\d,]*) words</span>', index, re.S):
@@ -544,6 +571,10 @@ def dictionary_checks(pages):
         out.append((idx, 'grand total says %s; the pages hold %d' % (m.group(1), sum(total.values()))))
     for w in sorted(set(DICT_BUILDLOG.findall(re.sub(r'<[^>]+>', '', index)))):
         out.append((idx, 'build-log wording: "%s"' % w))
+    for w in sorted(set(DICT_BUILDLOG.findall(meta_desc(index)))):
+        out.append((idx, 'build-log wording in the meta description: "%s"' % w))
+    if 'University of Madinah' in index:
+        out.append((idx, DICT_SOURCE_MSG))
     return out
 
 
@@ -571,6 +602,11 @@ def dict_selftest():
         ('dictionary-aa-2.html', '<a href="dictionary-bb.html">', '<a href="dictionary-index.html">', 'next part'),
         ('dictionary-bb.html', '<strong>1 words', '<strong>4 words', 'intro says'),
         ('dictionary-bb.html', '</main>', 'One duplicate skipped.</main>', 'build-log'),
+        ('dictionary-bb.html', '<main>', '<head><meta content="Ten words, verified." '
+                                         'name="description"></head><main>', 'meta description'),
+        ('dictionary-aa.html', '</main>', 'From the Islamic University of Madinah glossary.</main>', 'Madinah'),
+        ('dictionary-index.html', '<a href', '<head><meta property="og:description" content='
+                                            '"from the University of Madinah"></head><a href', 'Madinah'),
         ('dictionary-index.html', '<span>1 words', '<span>7 words', 'tile'),
         ('dictionary-index.html', '3 words, from', '30 words, from', 'grand total'),
     ]
